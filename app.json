@@ -1,0 +1,41 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/today/today",
+    "pages/random/random",
+    "pages/add/add"
+  ],
+  "window": {
+    "navigationBarTitleText": "Moon Menu",
+    "navigationBarBackgroundColor": "#fff7ef",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fff7ef",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#7b6253",
+    "selectedColor": "#c45d72",
+    "backgroundColor": "#fffaf5",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "菜单"
+      },
+      {
+        "pagePath": "pages/today/today",
+        "text": "今日"
+      },
+      {
+        "pagePath": "pages/random/random",
+        "text": "随机"
+      },
+      {
+        "pagePath": "pages/add/add",
+        "text": "添加"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

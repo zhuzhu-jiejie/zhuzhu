@@ -1,0 +1,66 @@
+page {
+  min-height: 100vh;
+  color: #39271f;
+  background:
+    radial-gradient(circle at 18% 0%, rgba(255, 213, 204, 0.48), transparent 28%),
+    linear-gradient(180deg, #fff7ef 0%, #f8efe4 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+}
+
+view,
+text,
+button,
+input,
+textarea {
+  box-sizing: border-box;
+}
+
+button {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  line-height: 1;
+}
+
+button::after {
+  border: 0;
+}
+
+.page {
+  padding: 28rpx 28rpx 48rpx;
+}
+
+.soft-panel {
+  border: 1rpx solid rgba(126, 86, 59, 0.12);
+  border-radius: 28rpx;
+  background: rgba(255, 252, 247, 0.86);
+  box-shadow: 0 18rpx 48rpx rgba(87, 53, 35, 0.08);
+}
+
+.primary-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88rpx;
+  border-radius: 999rpx;
+  color: #fff;
+  font-size: 30rpx;
+  font-weight: 700;
+  background: linear-gradient(135deg, #c45d72, #d88367);
+  box-shadow: 0 14rpx 32rpx rgba(196, 93, 114, 0.24);
+}
+
+.ghost-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 76rpx;
+  border: 1rpx solid rgba(196, 93, 114, 0.28);
+  border-radius: 999rpx;
+  color: #a0465c;
+  font-size: 28rpx;
+  font-weight: 650;
+  background: rgba(255, 255, 255, 0.58);
+}

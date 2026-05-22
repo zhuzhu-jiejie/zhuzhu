@@ -1,0 +1,55 @@
+<view class="page menu-page">
+  <view class="header">
+    <view>
+      <text class="eyebrow">小白专属菜单</text>
+      <view class="title">Moon Menu</view>
+      <view class="subtitle">今天想吃什么，都可以慢慢挑。</view>
+    </view>
+    <button class="cart-pill" bindtap="goToday">今日 {{orderCount}}</button>
+  </view>
+
+  <scroll-view class="category-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+    <view class="category-row">
+      <button
+        wx:for="{{categories}}"
+        wx:key="id"
+        class="category {{activeCategory === item.id ? 'active' : ''}}"
+        data-category="{{item.id}}"
+        bindtap="switchCategory"
+      >
+        {{item.name}}
+      </button>
+    </view>
+  </scroll-view>
+
+  <view class="dish-grid">
+    <view wx:for="{{visibleDishes}}" wx:key="id" class="dish-card soft-panel">
+      <view class="dish-art tone-{{item.imageTone}}">
+        <view class="plate"></view>
+        <view class="steam one"></view>
+        <view class="steam two"></view>
+        <text class="dish-category">{{item.categoryName || '我的菜'}}</text>
+      </view>
+      <view class="dish-body">
+        <view class="dish-topline">
+          <view>
+            <view class="dish-name">{{item.name}}</view>
+            <view class="dish-subtitle">{{item.subtitle || '从导入内容生成的私房菜'}}</view>
+          </view>
+          <button class="add-button" data-id="{{item.id}}" bindtap="addDish">+</button>
+        </view>
+        <view class="meta-block">
+          <text class="meta-label">食材</text>
+          <text class="meta-text" wx:for="{{item.ingredients}}" wx:for-item="ingredient" wx:key="name">{{ingredient.name}}{{ingredient.amount ? ' ' + ingredient.amount : ''}}{{index < item.ingredients.length - 1 ? '、' : ''}}</text>
+        </view>
+        <view class="meta-block">
+          <text class="meta-label">调料</text>
+          <text class="meta-text">{{item.seasonings.join('、') || '按口味调整'}}</text>
+        </view>
+        <view class="method">
+          <text wx:for="{{item.method}}" wx:for-item="step" wx:key="*this">{{index + 1}}. {{step}}{{index < item.method.length - 1 ? '  ' : ''}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

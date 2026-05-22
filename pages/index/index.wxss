@@ -1,0 +1,211 @@
+.menu-page {
+  padding-bottom: 132rpx;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24rpx;
+  padding: 18rpx 4rpx 22rpx;
+}
+
+.eyebrow {
+  color: #b35a6b;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.title {
+  margin-top: 8rpx;
+  color: #302018;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 62rpx;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.subtitle {
+  margin-top: 8rpx;
+  color: #876c5d;
+  font-size: 27rpx;
+}
+
+.cart-pill {
+  min-width: 132rpx;
+  height: 64rpx;
+  border-radius: 999rpx;
+  color: #fff;
+  font-size: 26rpx;
+  font-weight: 700;
+  background: #39271f;
+}
+
+.category-scroll {
+  margin: 14rpx -28rpx 26rpx;
+  white-space: nowrap;
+}
+
+.category-row {
+  display: flex;
+  gap: 16rpx;
+  padding: 0 28rpx;
+}
+
+.category {
+  min-width: 112rpx;
+  height: 64rpx;
+  padding: 0 28rpx;
+  border-radius: 999rpx;
+  color: #7b6253;
+  font-size: 27rpx;
+  background: rgba(255, 255, 255, 0.62);
+}
+
+.category.active {
+  color: #fff;
+  background: #c45d72;
+  box-shadow: 0 12rpx 28rpx rgba(196, 93, 114, 0.22);
+}
+
+.dish-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.dish-card {
+  overflow: hidden;
+}
+
+.dish-art {
+  position: relative;
+  height: 238rpx;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f5c4aa, #fff0c8);
+}
+
+.dish-art::before {
+  position: absolute;
+  inset: 28rpx;
+  border: 2rpx solid rgba(255, 255, 255, 0.72);
+  border-radius: 32rpx;
+  content: "";
+}
+
+.plate {
+  position: absolute;
+  left: 50%;
+  bottom: 34rpx;
+  width: 270rpx;
+  height: 112rpx;
+  margin-left: -135rpx;
+  border: 16rpx solid rgba(255, 255, 255, 0.86);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.34);
+  box-shadow: 0 24rpx 42rpx rgba(74, 43, 30, 0.16);
+}
+
+.steam {
+  position: absolute;
+  top: 52rpx;
+  width: 34rpx;
+  height: 76rpx;
+  border-left: 6rpx solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+}
+
+.steam.one {
+  left: 280rpx;
+}
+
+.steam.two {
+  left: 360rpx;
+  height: 92rpx;
+}
+
+.dish-category {
+  position: absolute;
+  left: 34rpx;
+  top: 30rpx;
+  padding: 10rpx 18rpx;
+  border-radius: 999rpx;
+  color: #6d4636;
+  font-size: 24rpx;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.tone-sage { background: linear-gradient(135deg, #b9caa5, #f6efd0); }
+.tone-caramel { background: linear-gradient(135deg, #d59a61, #f7d9a8); }
+.tone-chili { background: linear-gradient(135deg, #c95a45, #f3b38c); }
+.tone-pepper { background: linear-gradient(135deg, #5a4036, #dfb886); }
+.tone-cream { background: linear-gradient(135deg, #e7d5bc, #fff6dd); }
+.tone-brunch { background: linear-gradient(135deg, #f1bd67, #b9cfaa); }
+.tone-mango { background: linear-gradient(135deg, #f2b646, #fff0a8); }
+.tone-coffee { background: linear-gradient(135deg, #7d5a42, #dec1a0); }
+.tone-lemon { background: linear-gradient(135deg, #f4d858, #a6c98b); }
+.tone-berry { background: linear-gradient(135deg, #e98697, #ffe3dd); }
+.tone-custom { background: linear-gradient(135deg, #d9a7a1, #e8d9c7); }
+
+.dish-body {
+  padding: 26rpx;
+}
+
+.dish-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 22rpx;
+}
+
+.dish-name {
+  color: #33231b;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.dish-subtitle {
+  margin-top: 8rpx;
+  color: #8a7062;
+  font-size: 25rpx;
+}
+
+.add-button {
+  flex: 0 0 64rpx;
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 42rpx;
+  font-weight: 500;
+  background: #c45d72;
+}
+
+.meta-block {
+  margin-top: 18rpx;
+  line-height: 1.7;
+}
+
+.meta-label {
+  display: inline-flex;
+  margin-right: 12rpx;
+  padding: 5rpx 12rpx;
+  border-radius: 999rpx;
+  color: #9a4e5f;
+  font-size: 22rpx;
+  font-weight: 700;
+  background: rgba(196, 93, 114, 0.1);
+}
+
+.meta-text,
+.method {
+  color: #604b40;
+  font-size: 25rpx;
+}
+
+.method {
+  margin-top: 18rpx;
+  padding-top: 18rpx;
+  border-top: 1rpx dashed rgba(105, 73, 54, 0.18);
+  line-height: 1.7;
+}

@@ -1,0 +1,23 @@
+<view class="page random-page">
+  <view class="hero soft-panel">
+    <text class="eyebrow">Chef's Choice</text>
+    <view class="title">让 Moon Menu 决定</view>
+    <view class="subtitle">一份主菜、一份甜口、一杯饮品。适合“都可以”的时刻。</view>
+  </view>
+
+  <view class="meal-stack">
+    <view wx:for="{{meal}}" wx:key="id" class="meal-card soft-panel">
+      <view class="meal-mark tone-{{item.imageTone}}"></view>
+      <view class="meal-content">
+        <view class="meal-name">{{item.name}}</view>
+        <view class="meal-subtitle">{{item.subtitle}}</view>
+        <view class="meal-meta">{{item.categoryName || '我的菜'}} · {{item.ingredients.length}} 种食材</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="actions">
+    <button class="primary-button" bindtap="addMeal">就吃这份</button>
+    <button class="ghost-button" bindtap="roll">再摇一次</button>
+  </view>
+</view>

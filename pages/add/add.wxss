@@ -1,0 +1,87 @@
+.intro {
+  padding: 18rpx 4rpx 26rpx;
+}
+
+.eyebrow {
+  color: #b35a6b;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.title {
+  margin-top: 8rpx;
+  color: #302018;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 52rpx;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 12rpx;
+  color: #806658;
+  font-size: 27rpx;
+  line-height: 1.6;
+}
+
+.import-box,
+.preview {
+  padding: 28rpx;
+  margin-bottom: 24rpx;
+}
+
+.recipe-input {
+  width: 100%;
+  min-height: 310rpx;
+  padding: 24rpx;
+  border-radius: 22rpx;
+  color: #39271f;
+  font-size: 27rpx;
+  line-height: 1.65;
+  background: rgba(255, 247, 239, 0.95);
+}
+
+.media-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18rpx;
+  margin-top: 20rpx;
+}
+
+.media-hint {
+  margin-top: 14rpx;
+  color: #8b6c5c;
+  font-size: 24rpx;
+}
+
+.parse,
+.save {
+  margin-top: 24rpx;
+}
+
+.section-title {
+  color: #39271f;
+  font-size: 36rpx;
+  font-weight: 850;
+}
+
+.preview-block {
+  margin-top: 20rpx;
+  color: #604b40;
+  font-size: 26rpx;
+  line-height: 1.7;
+}
+
+.label {
+  display: inline-flex;
+  margin-right: 12rpx;
+  padding: 5rpx 14rpx;
+  border-radius: 999rpx;
+  color: #9a4e5f;
+  font-size: 22rpx;
+  font-weight: 700;
+  background: rgba(196, 93, 114, 0.1);
+}
+
+.method-line {
+  margin-top: 8rpx;
+}

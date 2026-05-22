@@ -1,0 +1,98 @@
+.random-page {
+  padding-bottom: 120rpx;
+}
+
+.hero {
+  padding: 36rpx 34rpx;
+  background:
+    linear-gradient(135deg, rgba(255, 250, 245, 0.92), rgba(255, 240, 226, 0.9)),
+    repeating-linear-gradient(90deg, rgba(196, 93, 114, 0.05) 0, rgba(196, 93, 114, 0.05) 2rpx, transparent 2rpx, transparent 18rpx);
+}
+
+.eyebrow {
+  color: #b35a6b;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.title {
+  margin-top: 12rpx;
+  color: #302018;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 50rpx;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 14rpx;
+  color: #806658;
+  font-size: 27rpx;
+  line-height: 1.6;
+}
+
+.meal-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+  margin-top: 26rpx;
+}
+
+.meal-card {
+  display: flex;
+  align-items: center;
+  gap: 22rpx;
+  padding: 22rpx;
+}
+
+.meal-mark {
+  flex: 0 0 128rpx;
+  width: 128rpx;
+  height: 128rpx;
+  border: 12rpx solid rgba(255, 255, 255, 0.76);
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5c4aa, #fff0c8);
+  box-shadow: inset 0 0 0 12rpx rgba(255, 255, 255, 0.28);
+}
+
+.tone-sage { background: linear-gradient(135deg, #b9caa5, #f6efd0); }
+.tone-caramel { background: linear-gradient(135deg, #d59a61, #f7d9a8); }
+.tone-chili { background: linear-gradient(135deg, #c95a45, #f3b38c); }
+.tone-pepper { background: linear-gradient(135deg, #5a4036, #dfb886); }
+.tone-cream { background: linear-gradient(135deg, #e7d5bc, #fff6dd); }
+.tone-brunch { background: linear-gradient(135deg, #f1bd67, #b9cfaa); }
+.tone-mango { background: linear-gradient(135deg, #f2b646, #fff0a8); }
+.tone-coffee { background: linear-gradient(135deg, #7d5a42, #dec1a0); }
+.tone-lemon { background: linear-gradient(135deg, #f4d858, #a6c98b); }
+.tone-berry { background: linear-gradient(135deg, #e98697, #ffe3dd); }
+.tone-custom { background: linear-gradient(135deg, #d9a7a1, #e8d9c7); }
+
+.meal-content {
+  min-width: 0;
+}
+
+.meal-name {
+  color: #33231b;
+  font-size: 34rpx;
+  font-weight: 850;
+}
+
+.meal-subtitle {
+  margin-top: 8rpx;
+  color: #806658;
+  font-size: 25rpx;
+  line-height: 1.45;
+}
+
+.meal-meta {
+  margin-top: 14rpx;
+  color: #b35a6b;
+  font-size: 23rpx;
+  font-weight: 700;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18rpx;
+  margin-top: 30rpx;
+}

@@ -1,0 +1,65 @@
+<view class="page today-page">
+  <view class="today-head">
+    <view>
+      <text class="eyebrow">Today's Table</text>
+      <view class="title">今日菜单</view>
+    </view>
+    <button class="clear" bindtap="clearToday">清空</button>
+  </view>
+
+  <view wx:if="{{order.length === 0}}" class="empty soft-panel">
+    <view class="empty-title">还没有点菜</view>
+    <view class="empty-text">去菜单里挑几道，或者让随机出餐帮忙决定。</view>
+  </view>
+
+  <view wx:else class="order-list">
+    <view wx:for="{{order}}" wx:key="id" class="order-card soft-panel">
+      <view class="order-top">
+        <view>
+          <view class="order-name">{{item.name}}</view>
+          <view class="order-type">{{item.category}}</view>
+        </view>
+        <view class="stepper">
+          <button data-id="{{item.id}}" bindtap="decrease">-</button>
+          <text>{{item.quantity}}</text>
+          <button data-id="{{item.id}}" bindtap="increase">+</button>
+        </view>
+      </view>
+      <input
+        class="note-input"
+        data-id="{{item.id}}"
+        value="{{item.note}}"
+        placeholder="口味备注，比如少辣、多汤、不要香菜"
+        bindblur="changeNote"
+      />
+      <button class="remove" data-id="{{item.id}}" bindtap="remove">从今日菜单移除</button>
+    </view>
+  </view>
+
+  <view class="shopping soft-panel">
+    <view class="section-title">采购清单</view>
+    <view wx:if="{{shoppingList.ingredients.length === 0}}" class="muted">点菜后自动汇总食材。</view>
+    <view wx:else class="buy-list">
+      <view wx:for="{{shoppingList.ingredients}}" wx:key="name" class="buy-row">
+        <text class="buy-name">{{item.name}}</text>
+        <text class="buy-amount">{{item.amountText}}</text>
+      </view>
+    </view>
+    <view class="seasoning">
+      <text class="seasoning-label">调料</text>
+      <text wx:for="{{shoppingList.seasonings}}" wx:key="name">{{item.name}}{{index < shoppingList.seasonings.length - 1 ? '、' : ''}}</text>
+      <text wx:if="{{shoppingList.seasonings.length === 0}}">暂无</text>
+    </view>
+  </view>
+
+  <view class="share-panel soft-panel">
+    <view class="section-title">发送给他</view>
+    <view class="share-text">生成一张菜单小票，或者复制文字清单直接发微信。</view>
+    <view class="share-actions">
+      <button class="primary-button" bindtap="drawReceipt">生成小票图</button>
+      <button class="ghost-button" bindtap="copyMessage">复制文字清单</button>
+    </view>
+  </view>
+
+  <canvas canvas-id="receiptCanvas" class="receipt-canvas"></canvas>
+</view>

@@ -1,0 +1,41 @@
+<view class="page add-page">
+  <view class="intro">
+    <text class="eyebrow">Recipe Import</text>
+    <view class="title">添加一道新菜</view>
+    <view class="subtitle">粘贴视频文案、图文菜谱或你自己的描述，先自动提取菜名、食材、调料和做法。</view>
+  </view>
+
+  <view class="import-box soft-panel">
+    <textarea
+      class="recipe-input"
+      value="{{sourceText}}"
+      maxlength="-1"
+      placeholder="例：菜名：蒜蓉西兰花&#10;食材：西兰花1颗，蒜4瓣&#10;调料：盐，蚝油&#10;做法：焯水；蒜末爆香；翻炒调味。"
+      bindinput="changeText"
+    />
+    <view class="media-row">
+      <button class="ghost-button" bindtap="chooseImage">添加图片</button>
+      <button class="ghost-button" bindtap="chooseVideo">添加视频</button>
+    </view>
+    <view wx:if="{{mediaPath}}" class="media-hint">已选择{{mediaType === 'image' ? '图片' : '视频'}}参考，会随菜品草稿保存。</view>
+    <button class="primary-button parse" bindtap="parseText">提取菜品信息</button>
+  </view>
+
+  <view wx:if="{{draft}}" class="preview soft-panel">
+    <view class="section-title">{{draft.name}}</view>
+    <view class="preview-block">
+      <text class="label">食材</text>
+      <text wx:for="{{draft.ingredients}}" wx:key="name">{{item.name}} {{item.amount}}{{index < draft.ingredients.length - 1 ? '、' : ''}}</text>
+    </view>
+    <view class="preview-block">
+      <text class="label">调料</text>
+      <text wx:for="{{draft.seasonings}}" wx:key="*this">{{item}}{{index < draft.seasonings.length - 1 ? '、' : ''}}</text>
+      <text wx:if="{{draft.seasonings.length === 0}}">按口味调整</text>
+    </view>
+    <view class="preview-block">
+      <text class="label">做法</text>
+      <view wx:for="{{draft.method}}" wx:key="*this" class="method-line">{{index + 1}}. {{item}}</view>
+    </view>
+    <button class="primary-button save" bindtap="saveDish">保存到菜单</button>
+  </view>
+</view>
