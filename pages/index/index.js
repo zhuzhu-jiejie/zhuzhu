@@ -5,6 +5,7 @@ const { addOrderItem, getCustomDishes } = require('../../utils/storage');
 Page({
   data: {
     activeCategory: 'all',
+    activeCategoryName: '全部',
     categories,
     dishes: [],
     visibleDishes: [],
@@ -28,8 +29,10 @@ Page({
 
   switchCategory(event) {
     const category = event.currentTarget.dataset.category;
+    const matched = this.data.categories.find((item) => item.id === category);
     this.setData({
       activeCategory: category,
+      activeCategoryName: matched ? matched.name : '全部',
       visibleDishes: this.filterDishes(this.data.dishes, category),
     });
   },
@@ -49,5 +52,13 @@ Page({
 
   goToday() {
     wx.switchTab({ url: '/pages/today/today' });
+  },
+
+  goRandom() {
+    wx.switchTab({ url: '/pages/random/random' });
+  },
+
+  goAdd() {
+    wx.switchTab({ url: '/pages/add/add' });
   },
 });

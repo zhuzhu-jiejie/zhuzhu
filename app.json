@@ -7,28 +7,28 @@
   ],
   "window": {
     "navigationBarTitleText": "Moon Menu",
-    "navigationBarBackgroundColor": "#fff7ef",
+    "navigationBarBackgroundColor": "#f3eadb",
     "navigationBarTextStyle": "black",
-    "backgroundColor": "#fff7ef",
+    "backgroundColor": "#f3eadb",
     "backgroundTextStyle": "dark"
   },
   "tabBar": {
-    "color": "#7b6253",
-    "selectedColor": "#c45d72",
-    "backgroundColor": "#fffaf5",
+    "color": "#a7978c",
+    "selectedColor": "#a8232b",
+    "backgroundColor": "#fffaf4",
     "borderStyle": "white",
     "list": [
       {
         "pagePath": "pages/index/index",
-        "text": "菜单"
+        "text": "首页"
       },
       {
         "pagePath": "pages/today/today",
-        "text": "今日"
+        "text": "点单"
       },
       {
         "pagePath": "pages/random/random",
-        "text": "随机"
+        "text": "出餐"
       },
       {
         "pagePath": "pages/add/add",

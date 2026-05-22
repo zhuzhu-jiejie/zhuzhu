@@ -6,26 +6,27 @@
 }
 
 .eyebrow {
-  color: #b35a6b;
+  color: #a8232b;
   font-size: 24rpx;
   font-weight: 700;
 }
 
 .title {
   margin-top: 8rpx;
-  color: #302018;
+  color: #a8232b;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 54rpx;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .clear {
   min-width: 104rpx;
   height: 58rpx;
-  border-radius: 999rpx;
-  color: #936b5d;
+  border-radius: 14rpx;
+  color: #a8232b;
   font-size: 25rpx;
-  background: rgba(255, 255, 255, 0.66);
+  font-weight: 750;
+  background: rgba(255, 250, 244, 0.86);
 }
 
 .empty {
@@ -33,7 +34,7 @@
 }
 
 .empty-title {
-  color: #39271f;
+  color: #a8232b;
   font-size: 34rpx;
   font-weight: 800;
 }
@@ -60,6 +61,10 @@
   margin-bottom: 24rpx;
 }
 
+.order-card {
+  border-left: 14rpx solid #a8232b;
+}
+
 .order-top {
   display: flex;
   align-items: center;
@@ -68,7 +73,7 @@
 }
 
 .order-name {
-  color: #33231b;
+  color: #3a2520;
   font-size: 34rpx;
   font-weight: 800;
 }
@@ -84,14 +89,14 @@
   align-items: center;
   height: 62rpx;
   overflow: hidden;
-  border-radius: 999rpx;
-  background: #f4e7dc;
+  border-radius: 14rpx;
+  background: #f2e3d3;
 }
 
 .stepper button {
   width: 62rpx;
   height: 62rpx;
-  color: #9d4f60;
+  color: #a8232b;
   font-size: 34rpx;
 }
 
@@ -108,7 +113,7 @@
   height: 78rpx;
   margin-top: 22rpx;
   padding: 0 22rpx;
-  border-radius: 18rpx;
+  border-radius: 14rpx;
   color: #4a352b;
   font-size: 26rpx;
   background: rgba(255, 247, 239, 0.95);
@@ -116,13 +121,13 @@
 
 .remove {
   margin-top: 14rpx;
-  color: #b35a6b;
+  color: #a8232b;
   font-size: 24rpx;
   text-align: left;
 }
 
 .section-title {
-  color: #39271f;
+  color: #a8232b;
   font-size: 34rpx;
   font-weight: 850;
 }
@@ -140,7 +145,7 @@
 }
 
 .buy-name {
-  color: #3d2a21;
+  color: #3a2520;
   font-size: 28rpx;
   font-weight: 700;
 }
@@ -162,11 +167,11 @@
   display: inline-flex;
   margin-right: 12rpx;
   padding: 5rpx 14rpx;
-  border-radius: 999rpx;
-  color: #9a4e5f;
+  border-radius: 10rpx;
+  color: #a8232b;
   font-size: 22rpx;
   font-weight: 700;
-  background: rgba(196, 93, 114, 0.1);
+  background: rgba(168, 35, 43, 0.08);
 }
 
 .share-actions {

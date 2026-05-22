@@ -1,55 +1,123 @@
-<view class="page menu-page">
-  <view class="header">
-    <view>
-      <text class="eyebrow">小白专属菜单</text>
-      <view class="title">Moon Menu</view>
-      <view class="subtitle">今天想吃什么，都可以慢慢挑。</view>
-    </view>
-    <button class="cart-pill" bindtap="goToday">今日 {{orderCount}}</button>
+<view class="page home-page">
+  <view class="brand-row">
+    <text class="paper-title brand-name">Moon Menu</text>
+    <text class="brand-note">for Xiaobai</text>
   </view>
 
-  <scroll-view class="category-scroll" scroll-x enhanced show-scrollbar="{{false}}">
+  <view class="hero-card soft-panel">
+    <view class="lamp-line"></view>
+    <view class="lamp"></view>
+    <view class="doodle-stage">
+      <view class="counter-line"></view>
+      <view class="mascot mascot-left">
+        <view class="mascot-ear left"></view>
+        <view class="mascot-ear right"></view>
+        <view class="mascot-face">
+          <view class="eye left"></view>
+          <view class="eye right"></view>
+          <view class="mouth"></view>
+        </view>
+        <view class="tiny-hand left"></view>
+        <view class="tiny-hand right"></view>
+      </view>
+      <view class="mascot mascot-right">
+        <view class="mascot-ear left"></view>
+        <view class="mascot-ear right"></view>
+        <view class="mascot-face">
+          <view class="eye left"></view>
+          <view class="eye right"></view>
+          <view class="mouth"></view>
+        </view>
+        <view class="tiny-hand left"></view>
+        <view class="tiny-hand right"></view>
+      </view>
+      <view class="bubble">今天吃点好的</view>
+      <view class="cake-line"></view>
+      <view class="cup-line"></view>
+    </view>
+  </view>
+
+  <view class="welcome-strip">
+    <view class="mini-badge">MM</view>
+    <view class="welcome-copy">
+      <view class="welcome-title">欢迎光临，请点餐</view>
+      <view class="welcome-subtitle">点好后生成小票发给我</view>
+    </view>
+    <button class="login-like" bindtap="goToday">今日 {{orderCount}}</button>
+  </view>
+
+  <view class="service-panel soft-panel">
+    <view class="service-tabs">
+      <button class="service-tab active">
+        <text class="tab-icon tableware"></text>
+        <text>堂食</text>
+      </button>
+      <button class="service-tab">
+        <text class="tab-icon bag"></text>
+        <text>自提</text>
+      </button>
+      <button class="service-tab">
+        <text class="tab-icon scooter"></text>
+        <text>外送</text>
+      </button>
+    </view>
+  </view>
+
+  <view class="category-panel soft-panel">
     <view class="category-row">
       <button
         wx:for="{{categories}}"
         wx:key="id"
+        wx:if="{{item.id !== 'all'}}"
         class="category {{activeCategory === item.id ? 'active' : ''}}"
         data-category="{{item.id}}"
         bindtap="switchCategory"
       >
-        {{item.name}}
+        <text class="cat-doodle cat-{{item.id}}"></text>
+        <text>{{item.name}}</text>
       </button>
     </view>
-  </scroll-view>
+  </view>
+
+  <view class="promo-grid">
+    <button class="promo-card red" bindtap="goToday">
+      <view class="promo-title">今日点单</view>
+      <view class="promo-sub">看看她想吃什么</view>
+      <view class="promo-doodle receipt"></view>
+    </button>
+    <button class="promo-card red" bindtap="goRandom">
+      <view class="promo-title">随机出餐</view>
+      <view class="promo-sub">拯救“都可以”</view>
+      <view class="promo-doodle sparkle"></view>
+    </button>
+    <button class="promo-card blue" bindtap="goAdd">
+      <view class="promo-title">添加新菜</view>
+      <view class="promo-sub">粘贴菜谱快速提取</view>
+    </button>
+    <button class="promo-card blue" bindtap="goToday">
+      <view class="promo-title">发送小票</view>
+      <view class="promo-sub">菜单和原料一起发</view>
+    </button>
+  </view>
+
+  <view class="section-head">
+    <text class="section-title">{{activeCategory === 'all' ? '今日推荐' : '正在点 ' + activeCategoryName}}</text>
+    <text class="section-more">共 {{visibleDishes.length}} 道</text>
+  </view>
 
   <view class="dish-grid">
     <view wx:for="{{visibleDishes}}" wx:key="id" class="dish-card soft-panel">
-      <view class="dish-art tone-{{item.imageTone}}">
-        <view class="plate"></view>
-        <view class="steam one"></view>
-        <view class="steam two"></view>
-        <text class="dish-category">{{item.categoryName || '我的菜'}}</text>
+      <view class="dish-left tone-{{item.imageTone}}">
+        <view class="plate-line"></view>
       </view>
       <view class="dish-body">
-        <view class="dish-topline">
-          <view>
-            <view class="dish-name">{{item.name}}</view>
-            <view class="dish-subtitle">{{item.subtitle || '从导入内容生成的私房菜'}}</view>
-          </view>
-          <button class="add-button" data-id="{{item.id}}" bindtap="addDish">+</button>
-        </view>
-        <view class="meta-block">
-          <text class="meta-label">食材</text>
-          <text class="meta-text" wx:for="{{item.ingredients}}" wx:for-item="ingredient" wx:key="name">{{ingredient.name}}{{ingredient.amount ? ' ' + ingredient.amount : ''}}{{index < item.ingredients.length - 1 ? '、' : ''}}</text>
-        </view>
-        <view class="meta-block">
-          <text class="meta-label">调料</text>
-          <text class="meta-text">{{item.seasonings.join('、') || '按口味调整'}}</text>
-        </view>
-        <view class="method">
-          <text wx:for="{{item.method}}" wx:for-item="step" wx:key="*this">{{index + 1}}. {{step}}{{index < item.method.length - 1 ? '  ' : ''}}</text>
+        <view class="dish-name">{{item.name}}</view>
+        <view class="dish-subtitle">{{item.subtitle || '从导入内容生成的私房菜'}}</view>
+        <view class="meta-line">
+          <text wx:for="{{item.ingredients}}" wx:for-item="ingredient" wx:key="name">{{ingredient.name}}{{index < item.ingredients.length - 1 ? ' / ' : ''}}</text>
         </view>
       </view>
+      <button class="add-button" data-id="{{item.id}}" bindtap="addDish">点</button>
     </view>
   </view>
 </view>

@@ -5,19 +5,19 @@
 .hero {
   padding: 36rpx 34rpx;
   background:
-    linear-gradient(135deg, rgba(255, 250, 245, 0.92), rgba(255, 240, 226, 0.9)),
-    repeating-linear-gradient(90deg, rgba(196, 93, 114, 0.05) 0, rgba(196, 93, 114, 0.05) 2rpx, transparent 2rpx, transparent 18rpx);
+    linear-gradient(135deg, rgba(255, 250, 245, 0.94), rgba(255, 246, 235, 0.9)),
+    repeating-linear-gradient(90deg, rgba(168, 35, 43, 0.05) 0, rgba(168, 35, 43, 0.05) 2rpx, transparent 2rpx, transparent 18rpx);
 }
 
 .eyebrow {
-  color: #b35a6b;
+  color: #a8232b;
   font-size: 24rpx;
   font-weight: 700;
 }
 
 .title {
   margin-top: 12rpx;
-  color: #302018;
+  color: #a8232b;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 50rpx;
   font-weight: 700;
@@ -71,7 +71,7 @@
 }
 
 .meal-name {
-  color: #33231b;
+  color: #3a2520;
   font-size: 34rpx;
   font-weight: 850;
 }
@@ -85,7 +85,7 @@
 
 .meal-meta {
   margin-top: 14rpx;
-  color: #b35a6b;
+  color: #a8232b;
   font-size: 23rpx;
   font-weight: 700;
 }

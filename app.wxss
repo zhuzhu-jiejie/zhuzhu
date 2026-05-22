@@ -1,9 +1,11 @@
 page {
   min-height: 100vh;
-  color: #39271f;
+  color: #3a2520;
   background:
-    radial-gradient(circle at 18% 0%, rgba(255, 213, 204, 0.48), transparent 28%),
-    linear-gradient(180deg, #fff7ef 0%, #f8efe4 100%);
+    radial-gradient(circle at 18% 12%, rgba(168, 35, 43, 0.06), transparent 24%),
+    radial-gradient(circle at 88% 6%, rgba(133, 177, 198, 0.18), transparent 20%),
+    repeating-linear-gradient(18deg, rgba(72, 48, 35, 0.025) 0, rgba(72, 48, 35, 0.025) 1rpx, transparent 1rpx, transparent 18rpx),
+    linear-gradient(180deg, #f3eadb 0%, #eee3d1 100%);
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
 }
 
@@ -29,14 +31,14 @@ button::after {
 }
 
 .page {
-  padding: 28rpx 28rpx 48rpx;
+  padding: 28rpx 28rpx 136rpx;
 }
 
 .soft-panel {
-  border: 1rpx solid rgba(126, 86, 59, 0.12);
-  border-radius: 28rpx;
-  background: rgba(255, 252, 247, 0.86);
-  box-shadow: 0 18rpx 48rpx rgba(87, 53, 35, 0.08);
+  border: 1rpx solid rgba(120, 70, 48, 0.08);
+  border-radius: 22rpx;
+  background: rgba(255, 251, 246, 0.92);
+  box-shadow: 0 16rpx 32rpx rgba(72, 48, 35, 0.08);
 }
 
 .primary-button {
@@ -44,12 +46,12 @@ button::after {
   align-items: center;
   justify-content: center;
   min-height: 88rpx;
-  border-radius: 999rpx;
+  border-radius: 16rpx;
   color: #fff;
   font-size: 30rpx;
   font-weight: 700;
-  background: linear-gradient(135deg, #c45d72, #d88367);
-  box-shadow: 0 14rpx 32rpx rgba(196, 93, 114, 0.24);
+  background: #a8232b;
+  box-shadow: 0 12rpx 26rpx rgba(168, 35, 43, 0.2);
 }
 
 .ghost-button {
@@ -57,10 +59,21 @@ button::after {
   align-items: center;
   justify-content: center;
   min-height: 76rpx;
-  border: 1rpx solid rgba(196, 93, 114, 0.28);
-  border-radius: 999rpx;
-  color: #a0465c;
+  border: 1rpx solid rgba(168, 35, 43, 0.18);
+  border-radius: 16rpx;
+  color: #a8232b;
   font-size: 28rpx;
   font-weight: 650;
-  background: rgba(255, 255, 255, 0.58);
+  background: rgba(255, 251, 246, 0.82);
+}
+
+.brand-red {
+  color: #a8232b;
+}
+
+.paper-title {
+  color: #a8232b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 800;
+  letter-spacing: 0;
 }

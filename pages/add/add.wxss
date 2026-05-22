@@ -3,14 +3,14 @@
 }
 
 .eyebrow {
-  color: #b35a6b;
+  color: #a8232b;
   font-size: 24rpx;
   font-weight: 700;
 }
 
 .title {
   margin-top: 8rpx;
-  color: #302018;
+  color: #a8232b;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 52rpx;
   font-weight: 700;
@@ -33,8 +33,8 @@
   width: 100%;
   min-height: 310rpx;
   padding: 24rpx;
-  border-radius: 22rpx;
-  color: #39271f;
+  border-radius: 14rpx;
+  color: #3a2520;
   font-size: 27rpx;
   line-height: 1.65;
   background: rgba(255, 247, 239, 0.95);
@@ -59,7 +59,7 @@
 }
 
 .section-title {
-  color: #39271f;
+  color: #a8232b;
   font-size: 36rpx;
   font-weight: 850;
 }
@@ -75,11 +75,11 @@
   display: inline-flex;
   margin-right: 12rpx;
   padding: 5rpx 14rpx;
-  border-radius: 999rpx;
-  color: #9a4e5f;
+  border-radius: 10rpx;
+  color: #a8232b;
   font-size: 22rpx;
   font-weight: 700;
-  background: rgba(196, 93, 114, 0.1);
+  background: rgba(168, 35, 43, 0.08);
 }
 
 .method-line {
